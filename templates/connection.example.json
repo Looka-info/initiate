@@ -1,0 +1,13 @@
+{
+  "transport": "streamable-http",
+  "url": "https://initiate.example/mcp",
+  "oauth": {
+    "client_id": "initiate-stores",
+    "resource": "https://initiate.example/mcp",
+    "scope": "stores:create",
+    "response_type": "code",
+    "code_challenge_method": "S256",
+    "token_endpoint_auth_method": "none",
+    "redirect_uri": "https://client.example/oauth/callback"
+  }
+}
